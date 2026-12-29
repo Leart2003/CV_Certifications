@@ -20,7 +20,13 @@
 
 <h3>FullStack Development</h3>
 <img src="./Leart Maloku (4)_page-0001.jpg">
+
+
+<h3>Blazor</h3>
+<img src="./UC-5c9da978-0df0-4bbc-95b8-531687b68086.jpg">
+
 <h3>Reference Letter</h3>
+
 
 
 <img src="./Reference Letter-Leart Maloku_page-0001.jpg">
